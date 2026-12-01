@@ -72,6 +72,10 @@ Check out some examples sites, then get started. The remaining essays show off C
 
 Or jump straight to the [documentation]({{ '/docs.html' | relative_url }}) for reference guides.
 
+{% include essay/feature/aside.html
+   objectid="rosejournal001"
+   text="This is the example item that I added back when we did our metadata workshop." %}
+
 ---
 
 {% include essay/feature/cta.html text="Use This Template →" link="https://github.com/new?template_name=cb-essay&template_owner=CollectionBuilder" description="Ready to start your own CB-Essay project?" %}
